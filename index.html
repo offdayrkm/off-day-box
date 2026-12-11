@@ -1,0 +1,353 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>OFF DAY | A Little Box. A Better Day.</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<script>
+function buildBox() {
+
+    const mood = document.getElementById("mood").value;
+    const treats = document.getElementById("treats").value;
+    const ball = document.getElementById("ball").value;
+    const stickers = document.getElementById("stickers").value;
+    const card = document.getElementById("card").value;
+
+    document.getElementById("box-summary").innerHTML = `
+        <strong>Your vibe:</strong> ${mood}<br>
+        <strong>Your treats:</strong> ${treats}<br>
+        <strong>Stress ball:</strong> ${ball}<br>
+        <strong>Sticker style:</strong> ${stickers}<br>
+        <strong>Your affirmation:</strong> ${card}
+    `;
+}
+</script>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">OFF DAY<span>.</span></a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#team">Our Team</a>
+                <a href="#products">What's Inside</a>
+                <a href="#experience">Experience</a>
+            </div>
+
+            <a href="#contact" class="nav-button">Get in Touch</a>
+        </nav>
+    </header>
+
+    <!-- HOMEPAGE -->
+    <section class="hero" id="home">
+
+        <p class="small-heading">YOUR MOMENT. YOUR RESET.</p>
+
+        <h1>A Little Box.<br>
+            <span>A Better Day.</span>
+        </h1>
+
+        <p class="hero-text">
+            Take a break from the everyday.
+            Discover little things that make a big difference.
+        </p>
+
+        <a href="#products" class="main-button">
+            EXPLORE THE BOX
+        </a>
+
+        <p class="hero-note">MADE FOR YOUR OFF DAY.</p>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <p class="small-heading">THE IDEA BEHIND THE BOX</p>
+
+        <h2>Everyone deserves a little time for themselves.</h2>
+
+        <p>
+            OFF DAY is a self-care gift box created to bring
+            relaxation, happiness and small moments of joy
+            into everyday life.
+        </p>
+
+    </section>
+
+<!-- MEET THE TEAM -->
+<section class="team" id="team">
+
+    <p class="small-heading">THE PEOPLE BEHIND THE IDEA</p>
+
+    <h2>Meet the Team.</h2>
+
+    <p class="team-intro">
+        Four minds. One idea. A little something special.
+    </p>
+
+    <div class="team-grid">
+
+        <div class="team-card">
+            <span class="member-number">01</span>
+            <h3>Maryam</h3>
+            <p class="role">Founder, CEO & Finance Director</p>
+            <p>Leading the team and managing finances,
+            budgeting and business planning.</p>
+        </div>
+
+        <div class="team-card">
+            <span class="member-number">02</span>
+            <h3>Kholod</h3>
+            <p class="role">Brand & Creative Director</p>
+            <p>Developing the OFF DAY identity,
+            packaging and creative direction.</p>
+        </div>
+
+        <div class="team-card">
+            <span class="member-number">03</span>
+            <h3>Fiza</h3>
+            <p class="role">Marketing & Customer Experience Manager</p>
+            <p>Managing product presentation,
+            promotion and customer experience.</p>
+        </div>
+
+        <div class="team-card">
+            <span class="member-number">04</span>
+            <h3>Rahaf</h3>
+            <p class="role">Quality Control Manager</p>
+            <p>Checking product quality,
+            packaging and every box detail.</p>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="products" id="products">
+
+        <p class="small-heading">A BOX FULL OF LITTLE JOYS</p>
+
+        <h2>What's Inside?</h2>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <div class="product-icon">🍫</div>
+                <h3>Chocolate</h3>
+                <p>A little sweet treat to brighten your day.</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-icon">🍬</div>
+                <h3>Candy</h3>
+                <p>A colourful touch of sweetness.</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-icon">🟢</div>
+                <h3>Stress Ball</h3>
+                <p>A fun way to release a little tension.</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-icon">💌</div>
+                <h3>Affirmation Card</h3>
+                <p>A handmade reminder to be kind to yourself.</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-icon">✨</div>
+                <h3>Stickers</h3>
+                <p>Little details to personalise your day.</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-icon">🎟️</div>
+                <h3>OFF DAY Coupons</h3>
+                <p>Mini passes for moments of relaxation.</p>
+            </div>
+
+        </div>
+
+        <p class="price">YOUR OFF DAY BOX — 20 SAR</p>
+
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section class="experience" id="experience">
+
+        <p class="small-heading">MORE THAN JUST A BOX</p>
+
+        <h2>Make Time for You.</h2>
+
+        <div class="steps">
+
+            <div>
+                <h3>01. RECEIVE</h3>
+                <p>Get your OFF DAY box.</p>
+            </div>
+
+            <div>
+                <h3>02. DISCOVER</h3>
+                <p>Explore all your little surprises.</p>
+            </div>
+
+            <div>
+                <h3>03. UNWIND</h3>
+                <p>Enjoy your moment of happiness.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    
+<!-- CUSTOMISE YOUR BOX -->
+<section class="customise" id="customise">
+
+    <p class="small-heading">MAKE IT YOURS</p>
+
+    <h2>Build Your OFF DAY Box.</h2>
+
+    <p class="customise-intro">
+        Your mood. Your choices. Your perfect little box.
+    </p>
+
+    <div class="customise-container">
+
+        <div class="customise-options">
+   
+<label>01. Choose your vibe</label>
+<select id="mood">
+    <option>Chill & Relaxed</option>
+    <option>Happy & Positive</option>
+    <option>Cozy & Comforting</option>
+    <option>Self-Care Mode</option>
+    <option>Peaceful & Calm</option>
+</select>
+
+</select>
+
+            </select>
+
+            <label>02. Choose your treats</label>
+            <select id="treats">
+                <option>Chocolate</option>
+                <option>Candy</option>
+                <option>Chocolate & Candy</option>
+            </select>
+
+            <label>03. Choose your stress ball colour</label>
+            <select id="ball">
+                <option>Pink</option>
+                <option>Blue</option>
+                <option>Purple</option>
+                <option>Green</option>
+                <option>Black</option>
+                <option>White</option>
+                <option>Surprise me!</option>
+            </select>
+
+            <label>04. Choose your sticker style</label>
+            <select id="stickers">
+                <option>Cute & Aesthetic</option>
+                <option>Funny & Gen Z</option>
+                <option>Motivational</option>
+                <option>Surprise me!</option>
+            </select>
+
+    
+               
+            
+<label>05. Your surprise affirmation card</label>
+<select id="card">
+    <option value="Surprise me!">Surprise me!</option>
+</select>
+
+
+            </select>
+
+            <button class="main-button" onclick="buildBox()">
+                CREATE MY BOX
+            </button>
+
+        </div>
+
+        <div class="box-preview">
+            <p class="small-heading">YOUR PERSONAL CREATION</p>
+
+            <h3>Your OFF DAY Box.</h3>
+
+            <p id="box-summary">
+                Your customised box will appear here.
+            </p>
+
+            <p class="preview-price">School project price: 20 SAR</p>
+
+            <p class="preview-note">
+                A little box. A better day.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+
+    <p class="small-heading">WE WOULD LOVE TO HEAR FROM YOU</p>
+
+    <h2>Let's Talk.</h2>
+
+    <p class="contact-intro">
+        Have a question or want to know more about OFF DAY?
+        Send our team a message.
+    </p>
+
+    <form class="contact-form"
+          action="https://formsubmit.co/offday.rkm@gmail.com"
+          method="POST">
+
+    
+<form class="contact-form"
+      action="https://formsubmit.co/offday.rkm@gmail.com"
+      method="POST">
+
+    <input type="hidden" name="_subject"
+           value="New message for OFF DAY">
+
+    <input type="hidden" name="_template" value="table">
+
+    <input type="text" name="name"
+           placeholder="Your Name" required>
+
+    <input type="email" name="email"
+           placeholder="Your Email Address" required>
+
+    <textarea name="message"
+              placeholder="Write your message here..."
+              rows="6" required></textarea>
+
+    <button type="submit" class="main-button">
+        SEND MESSAGE
+    </button>
+
+</form>
+
+
+</section>
